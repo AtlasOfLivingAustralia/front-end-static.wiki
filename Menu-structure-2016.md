@@ -1,5 +1,5 @@
 ### Start exploring
-* [Iconic species](http://lists.ala.org.au/iconic-species)
+* [Australian iconic species](http://lists.ala.org.au/iconic-species)
 * [Explore your area](http://biocache.ala.org.au/explore/your-area)
 * [Browse collections](http://collections.ala.org.au/)
 * [Browse datasets](http://collections.ala.org.au/datasets)
