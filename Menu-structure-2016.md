@@ -1,9 +1,10 @@
 ### Start exploring
-* Browse your region
-* Explore your area
-* Iconic species
+* [Iconic species](http://lists.ala.org.au/iconic-species)
+* [Explore your area](http://biocache.ala.org.au/explore/your-area)
+* [Browse collections](http://collections.ala.org.au/)
+* [Browse datasets](http://collections.ala.org.au/datasets)
 * --------
-* Education resources (Learning resources)
+* [Education resources (Learning resources)](http://www.ala.org.au/education-resources/)
 
 ###Search & analyse
 * Species collections
