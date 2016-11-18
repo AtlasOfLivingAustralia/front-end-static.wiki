@@ -7,36 +7,34 @@
 * [Education resources (Learning resources)](http://www.ala.org.au/education-resources/)
 
 ###Search & analyse
-* Species collections
-* Data sets
-* Search records
-* Spatial Portal
-* Phylolink
+* [Search species](http://bie.ala.org.au)
+* [Search occurrence records](http://biocache.ala.org.au)
+* [Regions tool](http://regions.ala.org.au)
+* [Mapping analysis - Spatial Portal](http://spatial.ala.org.au)
 * --------
-* Atlas Dashboard
+* [Atlas Dashboard](http://dashboard.ala.org.au)
 
- 
 ###Contribute / Participate?
-* Join a Citizen Science project
-* Record a sighting
-* Submit a data set
-* Digitise a record
+* [Join a Citizen Science project](http://biocollect.ala.org.au/) (should this be a landing page with CtA for Biocollect & DigiVol?)
+* [Record a sighting](http://sightings.ala.org.au)
+* [Submit a data set](http://www.ala.org.au/get-involved/upload-data-sets/)
+* [Digitise a record](http://digivol.ala.org.au) 
 * --------
-* Contact Us
+* [Contact Us](http://www.ala.org.au/about-the-atlas/contact-us/)
 
  
 ###Learn about the Atlas
-* About the Atlas
+* [About the Atlas](http://www.ala.org.au/about-the-atlas)
 * --------
-* How we
-* Communicate
-* Handle sensitive data
-* Integrate data
-* Upload datasets
+* [How we]()
+* [Communicate]()
+* [Handle sensitive data]()
+* [Integrate data]()
+* [Upload datasets]()
 * --------
-* How you can
-* Contribute to the Atlas
-* Find species information
-* Download data
-* Record a sighting
-* Use our API
+* [How you can]()
+* [Contribute to the Atlas]()
+* [Find species information]()
+* [Download data]()
+* [Record a sighting]() dupe or is this the How-to record-a-sighting?
+* [Use our API]()
