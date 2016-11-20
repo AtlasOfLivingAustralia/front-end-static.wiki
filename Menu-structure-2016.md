@@ -36,5 +36,5 @@
 * [Contribute to the Atlas]()
 * [Find species information]()
 * [Download data]()
-* [Record a sighting]() dupe or is this the How-to record-a-sighting?
+* [Record a sighting]() (dupe or is this the How-to record-a-sighting - if so probably covered by contribute link above?)
 * [Use our API]()
